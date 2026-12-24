@@ -1,0 +1,7 @@
+{
+    "name":"env",
+    "description":"A Driver That Contols display and windowing of apps",
+    "version": 0.01,
+    "C#":"ManageSelfProcess",
+    "StartUp":"@OnKernelLoad"
+}
