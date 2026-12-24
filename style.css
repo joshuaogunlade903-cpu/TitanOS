@@ -1,0 +1,461 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+._row{
+    display: flex;
+}
+._row-span{
+    display: flex;
+    justify-content: space-evenly;
+}
+._row-space{
+    display: flex;
+    justify-content: space-around;
+}
+._cc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+._mab-1{
+    margin-bottom: 1rem;
+}
+._pad-1{
+    padding: 5px;
+}
+._tbtn:hover{
+    background: rgba(255,255,255,0.9);
+    border-radius: 3px;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    background-image: url(app_icons/flowing-purple-mountain-spiral-bright-imagination-generated-by-ai.jpg);
+    background-size: 100%;
+    color: white;
+}
+.main .rock{
+    display: flex;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    padding:10px 20px;
+    height: 80px;
+    align-items: center;
+    z-index: 1;
+}
+.main .bottom{
+    display: flex;
+    padding:0px 20px;
+    background-color: rgba(255,255,255,0.2);
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    backdrop-filter: blur(12px);
+    justify-content: space-between;
+    border-radius: 7px;
+}
+.main .bottom img{
+    width: 30px;
+    height: 30px;
+    padding: 5px;
+    position: relative;
+}
+.main .bottom img:hover{
+    background: rgba(255,255,255,0.1);
+    border-radius: 3px;
+}
+.main .bottom .time{
+    font-family: monospace;
+    font-size: 10px;
+}
+.main .bottom .one{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+}
+.main .bottom .two{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+    justify-content: flex-end;
+}
+.main .bottom .battery{
+    position: relative;
+    bottom: 2px;
+}
+.loading{
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    z-index: 5;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-direction: column;
+}
+.loading h2{
+    font-family: monospace;
+    font-size: 40px;
+}
+.loading h4{
+    font-family: sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+.loading progress{
+    height: 8px;
+    width: 250px;
+}
+.ovly{
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    justify-content: center;
+    background-color: black;
+    align-items: center;
+}
+.user{
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    z-index: 2;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.user button{
+    font-family: monospace;
+    padding: 0 5px;
+}
+.user .no_pass{
+    display: none;
+}
+.user .no_pass button{
+    width: 130px;
+    padding: 5px;
+    font-family: monospace;
+}
+.ovly .content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+.ovly .content .users{
+    display: flex;
+}
+.ovly .content .users div{
+    border-radius: 10px;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    border: 1px solid gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+/* .ovly .content .users div h3{
+
+} */
+
+#search-menu{
+    width: 790px;
+    height: 80%;
+    left: 20px;
+    top: 7%;
+    background-color: rgba(255,255,255,0.1);
+    backdrop-filter: blur(45px);
+    border: none;
+    border-radius: 10px;
+}
+.search-div{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+.search-div .left{
+    width: 60%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.3);
+}
+.search-div .right{
+    width: 40%;
+    height: 100%;
+    padding: 10px;
+    color: white;
+}
+.search-div .right img{
+    width: 30px;
+    height: 30px;
+}
+
+.search-input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px 40px;
+    gap: 10px;
+    background-color: rgba(0,0,0,0.3);
+    outline: none;
+}
+.search-input input{
+    width: 100%;
+    height: 25px;
+    background-color: transparent;
+    border: none;
+    color: white;
+    padding: 0px 5px;
+    font-family: monospace;
+    letter-spacing: 1px;
+}
+
+.app-list{
+    padding: 20px;
+}
+
+.app-list .cont{
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 5px;
+    align-items: center;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.app-list .cont:hover{
+    background-color: rgba(255,255,255,0.1);
+}
+.app-list div div{
+    display: flex;
+    justify-content: flex-start;
+    gap: 1px;
+    flex-direction: column;
+    align-items: flex-start;
+    cursor: pointer;
+}
+.app-list img{
+    width: 35px;
+    height: 35px;
+}
+.app-list p{
+    color: rgb(193, 192, 192);
+    font-family: monospace;
+    font-size: 9px;
+    cursor: pointer;
+}
+.app-list h3{
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.win-toggle{
+    display: none;
+}
+
+.win{
+    width: 500px;
+    height: 300px;
+    background-color: rgba(255,255,255,0.2);
+    backdrop-filter: blur(12px);
+    padding: 2px;
+    border-radius: 5px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: left 0.32s linear, right 0.32 linear;
+}
+
+.win-size{
+    width: 100% !important;
+    height: calc(100% - 70px) !important;
+    top: 0px !important;
+    left: 0px !important;
+}
+
+.win .iconh{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+.win img{
+    width: 20px;
+    height: 20px;
+}
+.win .top{
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.win iframe{
+    width: 100%;
+    height: calc(100% - 30px);
+}
+.win .hl{
+    display: flex;
+    gap: 5px;
+    padding: 0px 10px;
+}
+.win .min{
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: green;
+}
+.win .med{
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: yellow;
+}
+.win .max{
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: red;
+}
+.icon-active{
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 5px;
+}
+.mobile-only{
+    display: none !important;
+}
+.desktop-only{
+    display: flex !important;
+}
+
+@media (pointer: coarse) and (hover: none){
+    .mobile-only{
+        display: flex !important;
+    }
+    .desktop-only{
+        display: none !important;
+    }
+    .win-size{
+        width: 100% !important;
+        height: 100% !important;
+        top: 0px !important;
+        left: 0px !important;
+    }
+    .win iframe{
+        width: 100%;
+        height: 100%;
+    }
+    .win{
+        padding: 0;
+        outline: none;
+    }
+    body{
+        background-image: url(app_icons/b2.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+}
+
+.mobile-nav{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: fixed;
+    z-index: 999;
+    bottom: 200px;
+    right: 20px;
+    touch-action: none;
+    user-select: none;
+}
+
+.popover{
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+    width: 300px;
+    height: 400px;
+    background-color: rgba(0,0,0,0.3);
+    backdrop-filter: blur(12px);
+    border-radius: 10px;
+    color: white;
+    margin: auto;
+    z-index: 971;
+}
+
+.popover .content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    height: 100%;
+    width: 100%;
+    overflow-y: auto;
+}
+
+.pophead{
+    font-family: monospace;
+    font-size: 12px;
+    padding: 10px;
+    border-bottom: 1px solid gray;
+    width: 100%;
+    text-align: center;
+}
+
+.iapp{
+    width: 60px;
+    height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: monospace;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 5px;
+    backdrop-filter: blur(12px);
+}
+
+.content .active-apps{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+    gap: 10px;
+}
+
+.content .active-apps .iapp img{
+    width: 30px;
+    height: 30px;
+    display: block;
+    max-width: 30px;
+    max-height: 30px;
+}
+
+.content .active-apps .iapp p{
+    font-family: monospace;
+    font-size: 10px;
+}

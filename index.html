@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TitanOs</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script type="importmap">
+        {
+            "imports": {
+                "assemblyscript": "/libs/asc/assemblyscript.js",
+                "assemblyscript/asc": "/libs/asc/asc.js",
+                "binaryen": "/libs/asc/index.js",
+                "long": "/libs/asc/index2.js"
+            }
+        }
+    </script>
+    <script async="true" src="/libs/asc/es-module-shims.wasm.min.js"></script>
+    <div class="loading">
+        <h2>TOS</h2>
+        <progress max="100" min="0" class="ln"></progress>
+        <h4 class="tos">Starting OS...</h4>
+    </div>
+    <div class="ovly">
+        <div class="content">
+            <h1>Choose An Account</h1>
+            <div class="users">
+                
+            </div>
+        </div>
+    </div>
+    <div class="user">
+        <i data-lucide="user" width="80" height="80"></i>
+        <h1 class="user-name">Hello</h1>
+        <div class="on_pass">
+            <input type="password">
+            <button>&gt;</button>
+        </div>
+        <div class="no_pass">
+            <button>Enter Desktop &gt;</button>
+        </div>
+    </div>
+    <div class="main">
+        <div class="content"></div>
+        <nav id="search-menu" popover>
+            <div class="search-div">
+                <div class="left both">
+                    <div class="search-input">
+                        <i data-lucide="search" color="white" width="15px" height="15px"></i>
+                        <input type="text">
+                    </div>
+                    <div class="app-list"></div>
+                </div>
+                <div class="right both">
+                    <h3 class="_mab-1">System Apps</h3>
+                    <div class="_row-span ">
+                        <p>Catlouge</p>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <nav id="terminal" popover>
+            <h2>Hello</h2>
+        </nav>
+        <div class="rock desktop-only">
+            <div class="bottom">
+                <div class="one">
+                    <img src="app_icons/search.png" alt="" onclick="toggleSearchMenu()">
+                    <img src="app_icons/terminal.png" alt="" onclick="toggleTerminalWindow()">
+                </div>    
+                <div class="two">
+                    <svg width="30" height="20" viewBox="0 0 50 24" class="battery">
+                        <rect
+                            x="2" y="9"
+                            width="40" height="16"
+                            rx="3"
+                            stroke="currentColor"
+                            strokeWidth="1.5"
+                        />
+                        <rect
+                            x="5" y="12"
+                            width="25" height="10"
+                            rx="1"
+                            fill="#22c55e"
+                        />
+                        <text
+                            x="12" y="21"
+                            width="25" height="10"
+                            rx="1"
+                            font-size="12px"
+                            fill="white">
+                            75%
+                        </text>                        
+                    </svg>
+                    <p class="time">2:4:6</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- MOBILE NAV -->
+     <div class="mobile-nav mobile-only">
+
+     </div>
+
+     <!-- SIMPLE POPOVER FOR ACTIVE APP LIST -->
+    <div class="capp mobile-only popover" popover>
+        <div class="content">
+            <h3 class="pophead">Active Apps</h3>
+            <div class="active-apps">
+                <div class="iapp napps">
+                    <i data-lucide="x" width="30" height="30"></i>
+                    <p>Close</p>
+                </div>
+            </div>
+        </div>
+
+    <script src="main.js" type="module"></script>
+    <script src="libs/lucide.min.js"></script>
+</body>
+</html>
