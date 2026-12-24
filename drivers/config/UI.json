@@ -1,0 +1,7 @@
+{
+    "name":"UI",
+    "description":"A Driver That Contols display and windowing of apps",
+    "version": 0.01,
+    "C#":"CreateWindows_ManageWindows",
+    "StartUp":"@OnKernelLoad"
+}
